@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Looker Studio Report</title>
+  <style>
+    html,body { height:100%; margin:0; font-family: system-ui, Arial, sans-serif; }
+    .report-frame { width:100%; height:80vh; border:0; }
+    .wrap { max-width:1200px; margin:0 auto; padding:16px; }
+    header { margin-bottom:12px; }
+    .notice { background:#fffae6; border:1px solid #ffe58f; padding:8px; border-radius:6px; margin-bottom:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>My Looker Studio App</h1>
+      <p class="notice">Replace the iframe src value below with the embed URL from Looker Studio (enable embedding in the report's Share &gt; Embed report settings).</p>
+    </header>
+
+    <!-- Replace the src value with the embed URL you get from Looker Studio -->
+    <iframe
+      class="report-frame"
+      src="https://lookerstudio.google.com/reporting/REPLACE_WITH_YOUR_REPORT_ID/page/1"
+      allowfullscreen
+      loading="lazy">
+    </iframe>
+
+    <footer style="margin-top:12px; font-size:0.9rem; color:#555;">
+      Hosted on GitHub Pages — hawhigh/garsia
+    </footer>
+  </div>
+</body>
+</html>
